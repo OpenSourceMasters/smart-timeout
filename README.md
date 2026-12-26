@@ -10,7 +10,7 @@ It needs Python 3.11 or later.
 ## Install
 
 ```sh
-pip install git+https://github.com/osm1/smart-timeout
+pip install git+https://github.com/OpenSourceMasters/smart-timeout
 ```
 
 ## Use
